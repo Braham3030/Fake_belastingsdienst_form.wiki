@@ -1,9 +1,9 @@
 # Day outro
 
-* Wat heb ik vandaag gedaan?
-* Hoeveel tijd heeft me dat gekost?
-* Wat heb ik geleerd?
-* Wat ga ik morgen doen?
+* What did I do today?
+* How much time did it cost me?
+* What did I learn today?
+* What will I do tomorrow?
 
 
 ## Day 1
