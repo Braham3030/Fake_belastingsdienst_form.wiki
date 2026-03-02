@@ -8,3 +8,8 @@
 
 * [Radio button styling](https://uiverse.io/risabbir/good-chicken-7)
 * [Radio button styling idea](https://moderncss.dev/pure-css-custom-styled-radio-buttons/)
+
+
+## Dynamic date picker javascript
+
+* [Dynamic date picker](https://gomakethings.com/setting-a-date-input-to-todays-date-with-vanilla-js/#:~:text=To%20automatically%20set%20a%20%5Btype,var%20date%20=%20new%20Date();)
