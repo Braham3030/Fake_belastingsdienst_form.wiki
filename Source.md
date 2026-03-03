@@ -13,3 +13,7 @@
 ## Dynamic date picker javascript
 
 * [Dynamic date picker](https://gomakethings.com/setting-a-date-input-to-todays-date-with-vanilla-js/#:~:text=To%20automatically%20set%20a%20%5Btype,var%20date%20=%20new%20Date();)
+
+## Date picker
+
+* [Date picker style](https://stackoverflow.com/questions/14946091/are-there-any-style-options-for-the-html5-date-picker)
