@@ -14,3 +14,11 @@
 ## Day 2
 
 * Today I have worked on the HTML part of the website (form). I have added multiple input and labels and then styled them afterwards. I also came to the conclusion that the styling was a bit off and started to add div's to the forms. With the use of div's, I was able to correct the UI and make it consistent again. I took more time to work with CSS, because the styling was not working at first without the div's. HTML content was added really fast in the morning. Worked. the whole day and made good progress.
+
+## Day 3
+
+* HTML and CSS progression made and more functions and content added. Radio buttons working with css styling. Each fieldset is shown as a box. The boxes show their radio buttons.
+
+## Day 4
+
+* Worked with javascript to validate certain parts of the form. Now showing correct date and the date is also limited to today's date. The date picker can now only choose today's date or date before today. Also made an enhancement with the BSN number. The BSN is being checked with the "eleven test". This test will ensure that the BSN number is correct. In the future: if the BSN number is not correct, it will show a warning or give the user a hint about the BSN number.
