@@ -22,3 +22,8 @@
 ## Day 4
 
 * Worked with javascript to validate certain parts of the form. Now showing correct date and the date is also limited to today's date. The date picker can now only choose today's date or date before today. Also made an enhancement with the BSN number. The BSN is being checked with the "eleven test". This test will ensure that the BSN number is correct. In the future: if the BSN number is not correct, it will show a warning or give the user a hint about the BSN number.
+
+
+## Day 5
+
+* Worked with html, css and javascript to further tweak the form. Also added the function to hide and show the next step in the form. Button to close the form is also styled. The animations were good, but do need to tweak them in order to not over animate the page.
