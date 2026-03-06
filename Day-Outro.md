@@ -27,3 +27,9 @@
 ## Day 5
 
 * Worked with html, css and javascript to further tweak the form. Also added the function to hide and show the next step in the form. Button to close the form is also styled. The animations were good, but do need to tweak them in order to not over animate the page.
+
+# Progress
+
+* March 6th 2026
+
+I have learnt to use different types of input types. The input types are very handy, because they have a standard styling within. This "input" element makes it easier to make the form. We also got a lesson to give us a perspective of how an input type is made without the use of an "input" element. This gave me a better understanding of how powerful HTML can be. Furthermore I made the form, and styled it using css. With css I was able to remove standard "input" type styling, and style it my own way. I have also made enhancements with animations and interactions on the form, in order to show feedback. I got some feedback about the form being to interactive with some elements, and also to cautious proceed with accessibility in mind.
