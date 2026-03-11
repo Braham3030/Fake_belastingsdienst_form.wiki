@@ -28,6 +28,14 @@
 
 * Worked with html, css and javascript to further tweak the form. Also added the function to hide and show the next step in the form. Button to close the form is also styled. The animations were good, but do need to tweak them in order to not over animate the page.
 
+## Day 6
+
+* Worked on the accessibility side of the form. I have put the label out of the input, in order to improve the user experience. I have also made improvements to the UI by adding more NS elements to the form.
+
+## Day 7
+
+* I have worked on the accessibility part once again. I have also made enhancements to the Ui with interactions and animations. Implemented the label to grow in size when focussed on the input. This gives the user feedback about what the user has selected on the form. I have also made progress with progressive disclosure. I have made certain options open certain boxes. With this the user will not have a cluttered screen. Also made enhancements with validation, by adding a customize button after completing a section of the form. With this the user will be updated about the current situation of the form. Also tweaked animations for the submit button.
+
 # Progress
 
 * March 6th 2026
