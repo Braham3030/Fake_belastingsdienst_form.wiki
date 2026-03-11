@@ -17,3 +17,7 @@
 ## Date picker
 
 * [Date picker style](https://stackoverflow.com/questions/14946091/are-there-any-style-options-for-the-html5-date-picker)
+
+## Blur event
+
+* [Blur event javascript](https://developer.mozilla.org/en-US/docs/Web/API/Element/blur_event)
