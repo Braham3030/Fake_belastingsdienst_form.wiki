@@ -21,3 +21,7 @@
 ## Blur event
 
 * [Blur event javascript](https://developer.mozilla.org/en-US/docs/Web/API/Element/blur_event)
+
+## Animations
+
+* [Cubic Bezier animations](https://www.cssportal.com/css-cubic-bezier-generator/)
