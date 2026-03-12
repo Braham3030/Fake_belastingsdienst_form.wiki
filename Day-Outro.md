@@ -52,3 +52,8 @@ Progressive disclosure has been more prominent within the design and now shows t
 
 There has also been an addition of saving certain parts of the form. Now whenever the user is done with a certain part of the form, that part collapses and shows a saved text. Next to the text there is a button with a glyph icon to showcase the customize button. This button reopens the file and gives the user access to correct any mistakes. 
 
+<details>
+<summary>Website video mobile</summary>
+https://github.com/user-attachments/assets/5f3153cc-00ad-4b86-ac67-08288cb871b5
+</details>
+
