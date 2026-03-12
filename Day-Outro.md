@@ -38,6 +38,17 @@
 
 # Progress
 
-* March 6th 2026
+* March 6th, 2026
 
 I have learnt to use different types of input types. The input types are very handy, because they have a standard styling within. This "input" element makes it easier to make the form. We also got a lesson to give us a perspective of how an input type is made without the use of an "input" element. This gave me a better understanding of how powerful HTML can be. Furthermore I made the form, and styled it using css. With css I was able to remove standard "input" type styling, and style it my own way. I have also made enhancements with animations and interactions on the form, in order to show feedback. I got some feedback about the form being to interactive with some elements, and also to cautious proceed with accessibility in mind.
+
+* March 13th, 2026
+
+This week I have made adjustments to the form in order to comply with accessibility constraints. I changed the way input and labels for typing were used in the form. The label used to animate from inside the input to the upper border. However, according to the weekly geek, I managed to see the problem with this method. The main problem with this tactic is the fact that users can get confused about the label animating out of the box. I have made adjustments by placing the label next to the input and give feedback when clicked on the label or input. This is a more clear and concise way of showing the input and helps the user by understanding which element is clicked on. 
+
+I have also tweaked certain animations on the page, the button at the end, now has an animation that is symmetrical in use. The animations on the form itself have been reduced by only showing a glow when hovered over or clicked on. 
+
+Progressive disclosure has been more prominent within the design and now shows the next step after choosing an answer. The rest of the form stays hidden and only show whenever the previous answer has been filled out. According to the filled in question, the user will see a different question. 
+
+There has also been an addition of saving certain parts of the form. Now whenever the user is done with a certain part of the form, that part collapses and shows a saved text. Next to the text there is a button with a glyph icon to showcase the customize button. This button reopens the file and gives the user access to correct any mistakes. 
+
