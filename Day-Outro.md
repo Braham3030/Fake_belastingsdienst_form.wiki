@@ -57,3 +57,7 @@ There has also been an addition of saving certain parts of the form. Now wheneve
 https://github.com/user-attachments/assets/5f3153cc-00ad-4b86-ac67-08288cb871b5
 </details>
 
+<details>
+<summary>Website video desktop</summary>
+https://github.com/user-attachments/assets/b1f15f5c-5f25-4f2e-bda8-9c452d0353ea
+</details>
