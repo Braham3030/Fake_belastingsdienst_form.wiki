@@ -36,6 +36,14 @@
 
 * I have worked on the accessibility part once again. I have also made enhancements to the Ui with interactions and animations. Implemented the label to grow in size when focussed on the input. This gives the user feedback about what the user has selected on the form. I have also made progress with progressive disclosure. I have made certain options open certain boxes. With this the user will not have a cluttered screen. Also made enhancements with validation, by adding a customize button after completing a section of the form. With this the user will be updated about the current situation of the form. Also tweaked animations for the submit button.
 
+## Day 8
+
+* Made big progression with the form. Now all fieldsets are hidden until the user chooses one answer. The next question is based upon the users chosen answer on the form. 
+
+* Added the "verkrijger" fieldset to the form. Here I have managed to add multiple users with the button beneath the fieldset. Whenever there are 2 or more fieldsets, the user can also remove the "verkrijger" from the form bij using the button on the top left side of the fieldset. Button styling is also added to the fieldset. The styling for the top left corner ("remove" button) needs to be adjusted, because it looks uniform with the legend. 
+
+* NS font has been added and bugs has been fixed. 
+
 # Progress
 
 * March 6th, 2026
