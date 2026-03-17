@@ -44,6 +44,10 @@
 
 * NS font has been added and bugs has been fixed. 
 
+## Day 9
+
+* Made progress to the page and further enhanced the progressive disclosure. Added the "volgende" button for the fieldset with inputs. This gives the user a better understanding of how to go to the next step. The submit button has also been hidden at start. The submit button will be visible when the user gets to the second last step of the form. This in order to not confuse the user with finishing the form too early, and getting a lot of error messages.
+
 # Progress
 
 * March 6th, 2026
